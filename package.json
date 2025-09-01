@@ -1,0 +1,22 @@
+{
+  "name": "node-cart-service",
+  "version": "1.0.0",
+  "description": "Simple Express service with /products and /cart endpoints",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "express",
+    "products",
+    "cart"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5"
+  }
+}
